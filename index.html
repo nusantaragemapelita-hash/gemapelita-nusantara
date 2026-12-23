@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KKN GEMA Pelita Nusantara</title>
+<meta name="description" content="Profil dan dokumentasi KKN Gerakan Mengabdi Pelita Nusantara, UMY 2027.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#home" class="brand"><img data-logo alt="Logo KKN GEMA"><span>GEMA Pelita Nusantara</span></a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#divisions">Divisions</a>
+    <a href="#documentation">Documentation</a><a href="#videos">Video Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap two">
+    <div>
+      <p class="label">COMMUNITY PROFILE</p>
+      <img class="hero-logo" data-logo alt="Logo resmi KKN GEMA Pelita Nusantara">
+      <h1><span><i>KKN GEMA</i></span><span><i>Pelita Nusantara</i></span></h1>
+      <p>Gerakan Mengabdi Pelita Nusantara adalah program KKN Mandiri 3T mahasiswa Universitas Muhammadiyah Yogyakarta yang berfokus pada pengabdian di wilayah tertinggal, terdepan, dan terluar.</p>
+      <p class="tagline">Pemuda-Pemudi Siap Mengabdi</p>
+      <a class="btn" href="#about">Explore Our Community</a>
+      <a class="btn ghost" href="#videos">Watch Our Journey</a>
+    </div>
+    <figure class="photo"><img id="heroPhoto" alt="Foto bersama KKN GEMA"><figcaption>Kampung Menjaga, Manggarai Barat</figcaption></figure>
+  </div>
+
+  <!-- Motion graphic: ekspedisi Yogyakarta ke Komodo -->
+  <svg class="voyage" viewBox="0 0 1200 220" role="img" aria-label="Animasi kapal berlayar dari Yogyakarta ke Manggarai Barat">
+    <path id="route" d="M90 125 C 300 40, 450 175, 650 110 S 950 55, 1110 115" fill="none" stroke="#D8BD78" stroke-width="3" stroke-dasharray="4 12" class="dash"/>
+    <circle cx="90" cy="125" r="8" class="pin"/><circle cx="1110" cy="115" r="8" class="pin"/>
+    <text x="90" y="80" text-anchor="middle">Yogyakarta</text><text x="1100" y="70" text-anchor="middle">Komodo, NTT</text>
+    <g class="ship">
+      <path d="M-28 0H28L18 13H-18Z" fill="#fff"/><path d="M-4 -40V-3H-27Z M2 -34V-3H22Z" fill="#D8BD78"/>
+      <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+    </g>
+    <path class="wave" d="M-200 180 q50 -22 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V230 H-200Z" fill="#267565"/>
+    <path class="wave slow" d="M-200 198 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V230 H-200Z" fill="#F5F8F6"/>
+  </svg>
+</section>
+
+<div class="stats wrap reveal">
+  <p><b data-count="5">0</b>Divisi</p><p><b id="total">0</b>Anggota</p><p><b data-count="2027">0</b>Periode KKN</p>
+</div>
+
+<section id="about" class="wrap reveal">
+  <h2>About Our Community</h2><p class="sub">Get to Know KKN GEMA Pelita Nusantara.</p>
+  <div class="two top">
+    <p class="lead">Ekspedisi Melangkah ke Timur: pengabdian di Desa/Dusun Menjaga (Desa Macang Tanggar), Kecamatan Komodo, Kabupaten Manggarai Barat, Nusa Tenggara Timur.</p>
+    <ul class="pillars">
+      <li><h3>Community Engagement</h3>Hadir dan terlibat langsung bersama masyarakat.</li>
+      <li><h3>Collaboration</h3>Bekerja sama antaranggota, warga, dan mitra.</li>
+      <li><h3>Social Contribution</h3>Memberi kontribusi nyata lewat program pengabdian.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="divisions" class="wrap reveal">
+  <h2>Meet Our Divisions</h2><p class="sub">Different Roles, One Purpose.</p>
+  <div class="grid" id="divGrid"></div>
+</section>
+
+<section id="documentation" class="wrap reveal">
+  <h2>Our Documentation</h2><p class="sub">Capturing Every Moment, Preserving Every Story.</p>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="gallery"></div>
+  <button class="btn" id="more">View All Documentation</button>
+</section>
+
+<section id="videos" class="wrap reveal">
+  <h2>Video Projects</h2><p class="sub">Stories of Our Journey Through Visual Experiences.</p>
+  <div class="grid three" id="videoGrid"></div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <div class="wrap">
+    <h2>Get in Touch</h2><p class="sub">Let’s Connect and Collaborate.</p>
+    <div class="links">
+      <a class="btn" href="mailto:nusantaragemapelita@gmail.com">Send Email</a>
+      <a class="btn" href="https://wa.me/6288983508224" target="_blank" rel="noopener">Contact WhatsApp</a>
+      <a class="btn" href="https://www.instagram.com/gemapelita.nusantara" target="_blank" rel="noopener">Visit Instagram</a>
+      <a class="btn" href="https://www.youtube.com/@gema-j8x" target="_blank" rel="noopener">Visit YouTube</a>
+      <a class="btn" href="https://www.tiktok.com/@gemapelitanusantara7" target="_blank" rel="noopener">Visit TikTok</a>
+    </div>
+    <p>nusantaragemapelita@gmail.com<br>088983508224<br>Sekretariat: Kasihan, Bantul</p>
+    <blockquote>“Terima kasih telah menjadi bagian dari perjalanan KKN GEMA PELITA NUSANTARA. Setiap langkah, kolaborasi, dan kontribusi menjadi bagian dari cerita yang akan terus dikenang.”</blockquote>
+  </div>
+</section>
+</main>
+
+<footer><img data-logo alt="Logo KKN GEMA"><p>KKN GEMA Pelita Nusantara<br>Pemuda-Pemudi Siap Mengabdi</p><p>© 2027 KKN GEMA PELITA NUSANTARA. All Rights Reserved.<br>Built with collaboration, creativity, and dedication.</p></footer>
+<a href="#home" class="totop" id="totop" aria-label="Kembali ke atas">↑</a>
+<dialog id="modal"><button id="close" aria-label="Tutup">✕</button><div id="modalBody"></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
